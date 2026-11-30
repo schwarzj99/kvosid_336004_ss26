@@ -8,26 +8,14 @@ E {}
 T {Middlebrook Loop Gain TB} 390 -1370 0 0 1 1 {}
 N 620 -230 620 -210 {
 lab=vout1}
-N 60 -570 60 -530 {
-lab=vid}
-N 60 -470 60 -400 {
-lab=GND}
-N 440 -640 450 -640 {
-lab=vipp}
-N 440 -480 450 -480 {
-lab=vinn}
-N 460 -600 490 -600 {
-lab=#net1}
 N 490 -610 490 -600 {
-lab=#net1}
+lab=vipp}
 N 490 -610 510 -610 {
-lab=#net1}
-N 460 -520 490 -520 {
-lab=#net1}
+lab=vipp}
 N 490 -520 490 -510 {
-lab=#net1}
+lab=vinn}
 N 490 -510 510 -510 {
-lab=#net1}
+lab=vinn}
 N 620 -740 620 -710 {
 lab=voutn1}
 N 760 -740 760 -710 {
@@ -67,26 +55,24 @@ lab=vr_n}
 N 760 -500 770 -510 {
 lab=vr_p}
 N 620 -500 620 -470 {
-lab=#net2}
+lab=#net1}
 N 620 -600 620 -590 {
-lab=#net3}
+lab=#net2}
 N 570 -610 610 -610 {
-lab=#net3}
+lab=#net2}
 N 610 -610 620 -620 {
-lab=#net3}
+lab=#net2}
 N 620 -600 630 -610 {
-lab=#net3}
+lab=#net2}
 N 630 -610 660 -610 {
-lab=#net3}
+lab=#net2}
 N 570 -510 610 -510 {
-lab=#net2}
+lab=#net1}
 N 610 -510 620 -520 {
-lab=#net2}
+lab=#net1}
 N 620 -500 630 -510 {
-lab=#net2}
+lab=#net1}
 N 630 -510 660 -510 {
-lab=#net2}
-N 460 -600 460 -520 {
 lab=#net1}
 N 380 -230 380 -210 {
 lab=vr}
@@ -132,26 +118,20 @@ N 1430 -520 1490 -520 {
 lab=voutp1}
 N 1430 -600 1490 -600 {
 lab=voutn1}
-N 40 -150 40 -120 {
+N 130 -150 130 -120 {
 lab=GND}
-N 40 -250 40 -210 {
+N 130 -250 130 -210 {
 lab=VDD}
-N 120 -150 120 -120 {
-lab=GND}
-N 120 -250 120 -210 {
-lab=di_pon}
 N 1140 -680 1140 -660 {
 lab=VDD}
-N 1100 -670 1100 -660 {
-lab=di_pon}
 N 1670 -600 1750 -600 {
-lab=voutp2}
+lab=#net3}
 N 1670 -520 1750 -520 {
-lab=voutn2}
+lab=#net4}
 N 1750 -650 1750 -600 {
-lab=voutp2}
+lab=#net3}
 N 1750 -520 1750 -470 {
-lab=voutn2}
+lab=#net4}
 N 1490 -600 1520 -520 {
 lab=voutn1}
 N 1520 -520 1570 -520 {
@@ -161,18 +141,9 @@ lab=voutp1}
 N 1520 -600 1570 -600 {
 lab=voutp1}
 N 1670 -600 1670 -590 {
-lab=voutp2}
+lab=#net3}
 N 1670 -530 1670 -520 {
-lab=voutn2}
-N 190 -490 190 -400 {lab=GND}
-N 300 -600 310 -600 {lab=vip}
-N 310 -520 310 -480 {lab=vin}
-N 300 -520 310 -520 {lab=vin}
-N 310 -480 380 -480 {lab=vin}
-N 310 -640 310 -600 {lab=vip}
-N 310 -640 380 -640 {lab=vip}
-N 300 -560 360 -560 {lab=vcmi}
-N 60 -570 140 -570 {lab=vid}
+lab=#net4}
 N 200 -150 200 -120 {
 lab=GND}
 N 200 -250 200 -210 {lab=vcmi}
@@ -190,25 +161,54 @@ lab=vr_n}
 N 760 -510 760 -500 {
 lab=vr_p}
 N 620 -650 620 -620 {
-lab=#net3}
+lab=#net2}
 N 620 -620 620 -600 {
-lab=#net3}
+lab=#net2}
 N 620 -530 620 -520 {
-lab=#net2}
+lab=#net1}
 N 620 -520 620 -500 {
-lab=#net2}
+lab=#net1}
 N 1630 -600 1670 -600 {
-lab=voutp2}
+lab=#net3}
 N 1630 -520 1670 -520 {
-lab=voutn2}
-C {devices/vsource.sym} 60 -500 0 0 {name=VIN value="0"
-}
+lab=#net4}
+N -50 -570 -50 -530 {
+lab=vid}
+N -50 -470 -50 -400 {
+lab=GND}
+N 50 -490 50 -400 {lab=GND}
+N 160 -600 260 -600 {lab=vip}
+N 160 -520 260 -520 {lab=vin}
+N -50 -570 0 -570 {lab=vid}
+N 160 -560 180 -560 {lab=vcmi}
+N 320 -600 490 -600 {lab=vipp}
+N 320 -520 490 -520 {lab=vinn}
+N 1840 -600 1880 -600 {lab=voutp2}
+N 1880 -520 1890 -520 {lab=voutn2}
+N 1880 -720 1880 -710 {lab=GND}
+N 1880 -720 1950 -720 {lab=GND}
+N 1880 -740 1880 -720 {lab=GND}
+N 1950 -720 1950 -710 {lab=GND}
+N 1950 -650 1950 -640 {lab=voutp2}
+N 1880 -640 1950 -640 {lab=voutp2}
+N 1880 -650 1880 -640 {lab=voutp2}
+N 1880 -640 1880 -600 {lab=voutp2}
+N 1880 -600 1890 -600 {lab=voutp2}
+N 1880 -410 1880 -400 {lab=GND}
+N 1880 -400 1950 -400 {lab=GND}
+N 1880 -400 1880 -380 {lab=GND}
+N 1950 -410 1950 -400 {lab=GND}
+N 1950 -480 1950 -470 {lab=voutn2}
+N 1880 -480 1950 -480 {lab=voutn2}
+N 1880 -480 1880 -470 {lab=voutn2}
+N 1880 -520 1880 -480 {lab=voutn2}
+N 1840 -520 1880 -520 {lab=voutn2}
+N 1750 -600 1780 -600 {lab=#net3}
+N 1750 -520 1780 -520 {lab=#net4}
 C {devices/launcher.sym} 270 -900 0 0 {name=h1
 descr="Annotate OP"
 tclcommand="set show_hidden_texts 1; xschem annotate_op"}
-C {devices/lab_pin.sym} 60 -570 1 0 {name=l1 sig_type=std_logic lab=vid}
 C {devices/lab_pin.sym} 620 -230 0 1 {name=l1 sig_type=std_logic lab=vout1}
-C {devices/gnd.sym} 60 -400 0 0 {name=l1 lab=GND}
 C {devices/code_shown.sym} -1240 -1500 0 0 {name=STIMULI
 only_toplevel=false
 value="
@@ -225,7 +225,7 @@ let f_stop = 5Meg
 let tper_sig = 1/f_sig
 let tfr_sig = tper_sig/2
 * R2/R1 = 1.3Meg/650k, so beta = R1/(R1+R2) = 1/3 at dc
-let Adc = 2
+let Adc = 10
 let beta = 1/(1+Adc)
 let v_step_o = 0.9
 let v_step_i = v_step_o/Adc
@@ -317,12 +317,6 @@ write filter_loopgain_middlebrook_tb.raw
 C {devices/vcvs.sym} 620 -180 0 0 {name=E4 value=1}
 C {devices/gnd.sym} 620 -120 0 0 {name=l18 lab=GND}
 C {devices/title.sym} 160 -40 0 0 {name=l22 author="Michael Koefinger"}
-C {devices/lab_pin.sym} 450 -640 1 0 {name=p3 sig_type=std_logic lab=vipp}
-C {devices/lab_pin.sym} 450 -480 3 0 {name=p4 sig_type=std_logic lab=vinn}
-C {devices/vsource.sym} 410 -640 3 0 {name=VIINP value=0
-}
-C {devices/vsource.sym} 410 -480 3 0 {name=VIINN value=0
-}
 C {devices/lab_pin.sym} 550 -160 2 1 {name=l5 sig_type=std_logic lab=voutn1}
 C {devices/lab_pin.sym} 550 -200 0 0 {name=l6 sig_type=std_logic lab=voutp1
 }
@@ -369,33 +363,19 @@ C {devices/lab_pin.sym} 960 -610 3 0 {name=p7 sig_type=std_logic lab=vi_opa_p}
 C {devices/lab_pin.sym} 960 -510 3 0 {name=p8 sig_type=std_logic lab=vi_opa_n}
 C {devices/lab_pin.sym} 1300 -600 1 0 {name=p9 sig_type=std_logic lab=vo_opa_n}
 C {devices/lab_pin.sym} 1300 -520 3 0 {name=p10 sig_type=std_logic lab=vo_opa_p}
-C {amp.sym} 960 -740 0 0 {name=xamp1}
-C {devices/vsource.sym} 40 -180 0 0 {name=V3 value=1.8
+C {amp_no_enable.sym} 960 -740 0 0 {name=xamp1}
+C {devices/vsource.sym} 130 -180 0 0 {name=V3 value=1.5
 }
-C {devices/gnd.sym} 40 -120 0 0 {name=l2 lab=GND}
-C {devices/vdd.sym} 40 -250 0 0 {name=l7 lab=VDD}
-C {devices/vsource.sym} 120 -180 0 0 {name=V4 value=1.8
-}
-C {devices/gnd.sym} 120 -120 0 0 {name=l33 lab=GND}
-C {devices/lab_pin.sym} 120 -250 1 0 {name=p61 sig_type=std_logic lab=di_pon}
+C {devices/gnd.sym} 130 -120 0 0 {name=l2 lab=GND}
+C {devices/vdd.sym} 130 -250 0 0 {name=l7 lab=VDD}
 C {devices/vdd.sym} 1140 -680 0 0 {name=l26 lab=VDD}
-C {devices/lab_pin.sym} 1100 -670 1 0 {name=p5 sig_type=std_logic lab=di_pon}
-C {devices/lab_pin.sym} 1750 -650 1 0 {name=l27 sig_type=std_logic lab=voutp2
-}
-C {devices/lab_pin.sym} 1750 -470 1 1 {name=l29 sig_type=std_logic lab=voutn2
-}
 C {devices/code_shown.sym} 40 -1060 0 0 {name=SAVE only_toplevel=true
 format="tcleval( @value )"
 value="
 .include [file rootname [file tail [xschem get schname]]].save
+.include /foss/designs/kvosid/macros/filter_cmos5l/scripts/sizing/filterPassivesSizing.spice
 "}
-C {devices/lab_wire.sym} 360 -640 0 0 {name=l3 sig_type=std_logic lab=vip}
-C {devices/lab_wire.sym} 360 -480 0 0 {name=l14 sig_type=std_logic lab=vin
-}
-C {devices/gnd.sym} 190 -400 0 0 {name=l15 lab=GND}
-C {single2dm.sym} 220 -560 0 0 {name=x2 gain=1}
-C {devices/lab_wire.sym} 360 -560 0 0 {name=l16 sig_type=std_logic lab=vcmi}
-C {devices/vsource.sym} 200 -180 0 0 {name=V2 value=0.9
+C {devices/vsource.sym} 200 -180 0 0 {name=V2 value=0.75
 }
 C {devices/gnd.sym} 200 -120 0 0 {name=l17 lab=GND}
 C {devices/lab_wire.sym} 200 -250 1 0 {name=l31 sig_type=std_logic lab=vcmi}
@@ -411,63 +391,205 @@ value="
 .lib cornerCAP.lib cap_typ
 "
       }
-C {res.sym} 540 -610 3 0 {name=R1
-value=\{1645*L_R1/W_R\}
-footprint=1206
-device=resistor
-m=1}
-C {res.sym} 540 -510 3 1 {name=R4
-value=\{1645*L_R1/W_R\}
-footprint=1206
-device=resistor
-m=1}
-C {res.sym} 620 -680 0 1 {name=R2
-value=\{1645*L_R2/W_R\}
-footprint=1206
-device=resistor
-m=1}
-C {res.sym} 620 -440 2 0 {name=R7
-value=\{1645*L_R2/W_R\}
-footprint=1206
-device=resistor
-m=1}
-C {res.sym} 690 -610 3 0 {name=R3
-value=\{1645*L_R3/W_R\}
-footprint=1206
-device=resistor
-m=1}
-C {res.sym} 690 -510 3 1 {name=R8
-value=\{1645*L_R3/W_R\}
-footprint=1206
-device=resistor
-m=1}
-C {res.sym} 1600 -600 3 0 {name=R5
-value=\{1645*L_R4/W_R\}
-footprint=1206
-device=resistor
-m=1}
-C {res.sym} 1600 -520 3 1 {name=R6
-value=\{1645*L_R4/W_R\}
-footprint=1206
-device=resistor
-m=1}
-C {capa.sym} 620 -560 0 0 {name=C3
+C {sg13cmos5l_pr/rhigh.sym} 540 -610 3 0 {name=R1
+w=\{W_R\}
+l=\{L_R1\}
+model=rhigh
+body=GND
+spiceprefix=X
+b=0
+ m=1
+  mm_ok=1
+value="expr_eng(  ( 1.6e-4 / @w + 1360.0 * ( (@b + 1)* @l + ( 1.081*@w + 0.18e-6 )*@b ) / ( @w - 0.04e-6 ) ) / @m  )"
+}
+C {sg13cmos5l_pr/rhigh.sym} 540 -510 3 1 {name=R4
+w=\{W_R\}
+l=\{L_R1\}
+model=rhigh
+body=GND
+spiceprefix=X
+b=0
+ m=1
+  mm_ok=1
+value="expr_eng(  ( 1.6e-4 / @w + 1360.0 * ( (@b + 1)* @l + ( 1.081*@w + 0.18e-6 )*@b ) / ( @w - 0.04e-6 ) ) / @m  )"
+}
+C {sg13cmos5l_pr/rhigh.sym} 690 -610 3 0 {name=R3
+w=\{W_R\}
+l=\{L_R3\}
+model=rhigh
+body=GND
+spiceprefix=X
+b=0
+ m=1
+  mm_ok=1
+value="expr_eng(  ( 1.6e-4 / @w + 1360.0 * ( (@b + 1)* @l + ( 1.081*@w + 0.18e-6 )*@b ) / ( @w - 0.04e-6 ) ) / @m  )"
+}
+C {sg13cmos5l_pr/rhigh.sym} 690 -510 3 1 {name=R8
+w=\{W_R\}
+l=\{L_R3\}
+model=rhigh
+body=GND
+spiceprefix=X
+b=0
+ m=1
+  mm_ok=1
+value="expr_eng(  ( 1.6e-4 / @w + 1360.0 * ( (@b + 1)* @l + ( 1.081*@w + 0.18e-6 )*@b ) / ( @w - 0.04e-6 ) ) / @m  )"
+}
+C {sg13cmos5l_pr/rhigh.sym} 1600 -600 3 0 {name=R5
+w=\{W_R\}
+l=\{L_R4\}
+model=rhigh
+body=GND
+spiceprefix=X
+b=0
+ m=1
+  mm_ok=1
+value="expr_eng(  ( 1.6e-4 / @w + 1360.0 * ( (@b + 1)* @l + ( 1.081*@w + 0.18e-6 )*@b ) / ( @w - 0.04e-6 ) ) / @m  )"
+}
+C {sg13cmos5l_pr/rhigh.sym} 1600 -520 3 1 {name=R6
+w=\{W_R\}
+l=\{L_R4\}
+model=rhigh
+body=GND
+spiceprefix=X
+b=0
+ m=1
+  mm_ok=1
+value="expr_eng(  ( 1.6e-4 / @w + 1360.0 * ( (@b + 1)* @l + ( 1.081*@w + 0.18e-6 )*@b ) / ( @w - 0.04e-6 ) ) / @m  )"
+}
+C {sg13cmos5l_pr/cap_cmomf.sym} 620 -560 0 0 {name=C3
+model=cap_cmomf
+w=\{L_C1\}
+l=\{L_C1\}
+mmin=1
+mmax=4
+subblock=0
 m=1
-value=\{1.287p*L_C1*L_C1\}
+mm_ok=1
+spiceprefix=X
+}
+C {sg13cmos5l_pr/rhigh.sym} 620 -680 2 0 {name=R2
+w=\{W_R\}
+l=\{L_R2\}
+model=rhigh
+body=GND
+spiceprefix=X
+b=0
+ m=1
+  mm_ok=1
+value="expr_eng(  ( 1.6e-4 / @w + 1360.0 * ( (@b + 1)* @l + ( 1.081*@w + 0.18e-6 )*@b ) / ( @w - 0.04e-6 ) ) / @m  )"
+}
+C {sg13cmos5l_pr/rhigh.sym} 620 -440 0 1 {name=R7
+w=\{W_R\}
+l=\{L_R2\}
+model=rhigh
+body=GND
+spiceprefix=X
+b=0
+ m=1
+  mm_ok=1
+value="expr_eng(  ( 1.6e-4 / @w + 1360.0 * ( (@b + 1)* @l + ( 1.081*@w + 0.18e-6 )*@b ) / ( @w - 0.04e-6 ) ) / @m  )"
+}
+C {sg13cmos5l_pr/cap_cmomf.sym} 760 -680 0 0 {name=C1
+model=cap_cmomf
+w=\{L_C2\}
+l=\{L_C2\}
+mmin=1
+mmax=4
+subblock=0
+m=1
+mm_ok=1
+spiceprefix=X
+}
+C {sg13cmos5l_pr/cap_cmomf.sym} 760 -440 0 0 {name=C2
+model=cap_cmomf
+w=\{L_C2\}
+l=\{L_C2\}
+mmin=1
+mmax=4
+subblock=0
+m=1
+mm_ok=1
+spiceprefix=X
+}
+C {sg13cmos5l_pr/cap_cmomf.sym} 1670 -560 0 0 {name=C4
+model=cap_cmomf
+w=\{L_C3\}
+l=\{L_C3\}
+mmin=1
+mmax=4
+subblock=0
+m=1
+mm_ok=1
+spiceprefix=X
+}
+C {devices/vsource.sym} -50 -500 0 0 {name=VIN value="0 AC 1"
+}
+C {devices/lab_wire.sym} 220 -600 0 0 {name=l3 sig_type=std_logic lab=vip}
+C {devices/lab_wire.sym} 220 -520 0 0 {name=l14 sig_type=std_logic lab=vin
+}
+C {devices/lab_wire.sym} -50 -570 1 0 {name=l15 sig_type=std_logic lab=vid}
+C {devices/gnd.sym} -50 -400 0 0 {name=l16 lab=GND}
+C {devices/gnd.sym} 50 -400 0 0 {name=l25 lab=GND}
+C {devices/lab_wire.sym} 370 -600 0 0 {name=p3 sig_type=std_logic lab=vipp}
+C {devices/lab_wire.sym} 370 -520 0 0 {name=p4 sig_type=std_logic lab=vinn}
+C {devices/vsource.sym} 290 -600 3 0 {name=VIINP value=0
+}
+C {devices/vsource.sym} 290 -520 3 1 {name=VIINN value=0
+}
+C {single2dm.sym} 80 -560 0 0 {name=x1 gain=1}
+C {devices/lab_pin.sym} 180 -560 2 0 {name=l28 sig_type=std_logic lab=vcmi}
+C {launcher.sym} 270 -935 0 0 {name=h3
+descr=SimulateNGSPICE
+tclcommand="
+# Setup the default simulation commands if not already set up
+# for example by already launched simulations.
+set_sim_defaults
+puts $sim(spice,1,cmd) 
+
+# Change the Xyce command. In the spice category there are currently
+# 5 commands (0, 1, 2, 3, 4). Command 3 is the Xyce batch
+# you can get the number by querying $sim(spice,n)
+set sim(spice,1,cmd) \{ngspice  \\"$N\\" -a\}
+
+# change the simulator to be used (Xyce)
+set sim(spice,default) 0
+
+# Create FET and BIP .save file
+file mkdir $netlist_dir
+write_data [save_params] $netlist_dir/[file rootname [file tail [xschem get current_name]]].save
+
+# run netlist and simulation
+xschem save; xschem netlist
+simulate
+"}
+C {devices/lab_pin.sym} 1890 -520 2 0 {name=l32 sig_type=std_logic lab=voutn2
+}
+C {devices/lab_pin.sym} 1890 -600 0 1 {name=l33 sig_type=std_logic lab=voutp2
+}
+C {devices/vsource.sym} 1810 -600 3 0 {name=VIOP1 value=0
+}
+C {devices/vsource.sym} 1810 -520 3 1 {name=VION1 value=0
+}
+C {res.sym} 1880 -680 0 0 {name=R9
+value=560k
+footprint=1206
+device=resistor
+m=1}
+C {capa.sym} 1950 -680 0 0 {name=C5
+m=1
+value=5p
 footprint=1206
 device="ceramic capacitor"}
-C {capa.sym} 760 -680 0 0 {name=C1
+C {devices/gnd.sym} 1880 -740 2 0 {name=l34 lab=GND}
+C {res.sym} 1880 -440 2 1 {name=R10
+value=560k
+footprint=1206
+device=resistor
+m=1}
+C {capa.sym} 1950 -440 2 1 {name=C6
 m=1
-value=\{1.287p*L_C2*L_C2\}
+value=5p
 footprint=1206
 device="ceramic capacitor"}
-C {capa.sym} 760 -440 2 1 {name=C2
-m=1
-value=\{1.287p*L_C2*L_C2\}
-footprint=1206
-device="ceramic capacitor"}
-C {capa.sym} 1670 -560 0 0 {name=C4
-m=1
-value=\{1.287p*L_C3*L_C3\}
-footprint=1206
-device="ceramic capacitor"}
+C {devices/gnd.sym} 1880 -380 0 1 {name=l35 lab=GND}

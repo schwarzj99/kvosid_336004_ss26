@@ -16,7 +16,7 @@
   "multiplot_config": [
     {
       "mode": "Histogram",
-      "param": "Adc_ol_dB",
+      "param": "ac1.Adc",
       "dist": "Gauss (Normal)",
       "bins": "Auto",
       "zoom": false,
@@ -24,7 +24,7 @@
       "compare": "None",
       "x_col": "temp",
       "y_col": "temp",
-      "target": "Adc_ol_dB",
+      "target": "ac1.Adc",
       "all_params": false,
       "tran_signals": "All Signals",
       "tran_run_mode": "All Valid",

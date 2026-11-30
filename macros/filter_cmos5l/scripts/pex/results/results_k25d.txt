@@ -1,0 +1,15 @@
+### out_u5
+Device;Net1;Net2;Capacitance [fF];Resistance [Ω]
+C1;MINUS;PLUS;24.042;
+C2;MINUS;VSUBS;2.774;
+C3;PLUS;VSUBS;2.774;
+### out_u10
+Device;Net1;Net2;Capacitance [fF];Resistance [Ω]
+C1;MINUS;PLUS;110.808;
+C2;MINUS;VSUBS;6.368;
+C3;PLUS;VSUBS;6.502;
+### out_u1971
+Device;Net1;Net2;Capacitance [fF];Resistance [Ω]
+C1;MINUS;PLUS;462.479;
+C2;MINUS;VSUBS;17.266;
+C3;PLUS;VSUBS;17.266;

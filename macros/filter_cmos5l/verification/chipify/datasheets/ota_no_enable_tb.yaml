@@ -1,6 +1,6 @@
 parameters:
-  temp: [-40, 27, 50, 80, 130]
-  seed: range(10)
+  temp: [-50, 27, 130]
+  seed: range(100)
   mos_corner: ['tt']
   res_corner: ['typ']
   VDD: [1.5]

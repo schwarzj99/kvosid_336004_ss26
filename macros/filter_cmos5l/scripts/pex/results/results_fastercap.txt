@@ -1,0 +1,35 @@
+### outfc_u5/u5__u5/u5_FasterCap_Expanded_Netlist.csv
+Device;Net1;Net2;Capacitance [fF]
+Cext_0_1;sub!;PLUS;1.54
+Cext_0_2;sub!;MINUS;1.55
+Cext_1_2;PLUS;MINUS;24.23
+Cext_1_1;PLUS;sub!;0.13
+Cext_2_2;MINUS;sub!;0.15
+### outfc_u5p/u5p__u5p/u5p_FasterCap_Expanded_Netlist.csv
+Device;Net1;Net2;Capacitance [fF]
+Cext_0_1;sub!;PLUS;1.69
+Cext_0_2;sub!;MINUS;1.68
+Cext_1_2;PLUS;MINUS;24.43
+Cext_1_1;PLUS;sub!;0.26
+Cext_2_2;MINUS;sub!;0.29
+### outfc_u5p_tight/u5p__u5p/u5p_FasterCap_Expanded_Netlist.csv
+Device;Net1;Net2;Capacitance [fF]
+Cext_0_1;sub!;PLUS;1.74
+Cext_0_2;sub!;MINUS;1.74
+Cext_1_2;PLUS;MINUS;24.16
+Cext_1_1;PLUS;sub!;0.3
+Cext_2_2;MINUS;sub!;0.31
+### outfc_u10/u10__u10/u10_FasterCap_Expanded_Netlist.csv
+Device;Net1;Net2;Capacitance [fF]
+Cext_0_1;sub!;PLUS;2.48
+Cext_0_2;sub!;MINUS;2.34
+Cext_1_2;PLUS;MINUS;110.34
+Cext_1_1;PLUS;sub!;2.44
+Cext_2_2;MINUS;sub!;2.38
+### outfc_u1971/u1971__u1971/u1971_FasterCap_Expanded_Netlist.csv
+Device;Net1;Net2;Capacitance [fF]
+Cext_0_1;sub!;PLUS;7.96
+Cext_0_2;sub!;MINUS;7.94
+Cext_1_2;PLUS;MINUS;460.78
+Cext_1_1;PLUS;sub!;5.84
+Cext_2_2;MINUS;sub!;5.52

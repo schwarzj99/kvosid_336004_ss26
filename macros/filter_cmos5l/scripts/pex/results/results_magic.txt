@@ -1,0 +1,37 @@
+### out_u5
+node "MINUS" 55 2669.18
+node "PLUS" 55 2668.99
+cap "MINUS" "PLUS" 24128.5
+### out_u10
+node "MINUS" 233 6341.17
+node "PLUS" 239 6461.57
+cap "MINUS" "PLUS" 112312
+### out_u1971
+node "MINUS" 978 16774.4
+node "PLUS" 978 16774.4
+cap "MINUS" "PLUS" 469205
+### out_a22_s1
+node "MINUS" 0 0
+node "m1_85_3900#" 3804 46656.8
+node "PLUS" 3913 68504.9
+cap "m1_85_3900#" "PLUS" 1.87973e+06
+### out_d33_s0p25
+node "MINUS" 8855 117548
+node "PLUS" 8855 117548
+cap "MINUS" "PLUS" 4.22408e+06
+### out_d33_s0p5
+node "MINUS" 8831 119351
+node "PLUS" 8831 119351
+cap "MINUS" "PLUS" 4.2235e+06
+### out_d33_s1
+node "MINUS" 8783 122591
+node "PLUS" 8783 122591
+cap "MINUS" "PLUS" 4.22238e+06
+### out_d33_s2
+node "MINUS" 8694 127642
+node "PLUS" 8694 127642
+cap "MINUS" "PLUS" 4.22126e+06
+### out_d33_s4
+node "MINUS" 8543 134985
+node "PLUS" 8543 134985
+cap "MINUS" "PLUS" 4.21998e+06
